@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم بازگشت کالا</title>
+</head>
+
+<body>
+
+    <h2>فرم درخواست بازگشت کالا</h2>
+    <form action="#" method="post">
+
+        <label>نام و نام خانوادگی:</label>
+        <input type="text" name="fullname" required>
+
+        <br><br>
+
+        <label>شماره سفارش:</label>
+        <input type="text" name="order_id" placeholder="00xxxxx" required>
+
+        <br><br>
+
+        <label>نام کالا:</label>
+        <input type="text" name="product_name" required>
+
+        <br><br>
+
+        <label>تاریخ خرید:</label>
+        <input type="date" name="purchase_date">
+
+        <br><br>
+
+        <label>تعداد کالا:</label>
+        <input type="number" name="quantity" min="1" required>
+
+        <br><br>
+
+        <label>دلیل بازگشت کالا:</label>
+        <select name="return_reason" required>
+            <option value="">انتخاب کنید</option>
+            <option value="damaged">کالا آسیب دیده است</option>
+            <option value="wrong">کالای اشتباه ارسال شده</option>
+            <option value="different">مغایرت با توضیحات</option>
+            <option value="other">سایر موارد</option>
+        </select>
+
+        <br><br>
+
+        <label>توضیحات بیشتر:</label>
+        <br>
+        <textarea name="description" rows="5"></textarea>
+
+        <br><br>
+
+        <label for="product_image">تصویر کالا:</label>
+        <br>
+        <input type="file" id="product_image" name="product_image" accept="image/*" required>
+
+        <br><br>
+
+
+        <label>
+            <input type="checkbox" name="agreement" required>
+            قوانین بازگشت کالا را مطالعه کرده‌ام.
+        </label>
+
+        <br><br>
+
+        <button type="submit">ثبت درخواست مرجوعی</button>
+        <button type="reset">پاک کردن فرم</button>
+
+    </form>
+</body>
+
+</html>
